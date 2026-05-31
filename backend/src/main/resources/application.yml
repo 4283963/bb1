@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: exhibition-control-center
+
+exhibition:
+  websocket:
+    client-timeout: 300000
+    heartbeat-interval: 30000
